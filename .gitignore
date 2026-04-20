@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+catboost_info/
+model/*.pkl
+model/*.json
+.env
